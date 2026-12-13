@@ -1,0 +1,28 @@
+{
+  "title": "2.5D",
+  "description": "Open-world 3D city parkour and web-swinging game at sunset and nightfall.",
+  "image": "/src/assets/images/social_card_1797178341838.jpg",
+  "tags": [
+    "2.5D",
+    "3D game",
+    "WebGL",
+    "parkour",
+    "web-swinging",
+    "open world"
+  ],
+  "author": "2.5D",
+  "robots": "index,follow",
+  "canonical": "/",
+  "structuredData": {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "2.5D",
+    "description": "Open-world 3D city parkour and web-swinging game at sunset and nightfall.",
+    "url": "https://barley.getmach.cloud/",
+    "image": "https://barley.getmach.cloud/src/assets/images/social_card_1797178341838.jpg",
+    "genre": ["Action", "Parkour", "Open World"],
+    "playMode": "SinglePlayer",
+    "applicationCategory": "Game",
+    "operatingSystem": "Web Browser"
+  }
+}
